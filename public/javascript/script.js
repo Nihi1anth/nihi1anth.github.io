@@ -93,3 +93,26 @@ document.getElementById('lead-form').addEventListener('submit', function (e) {
     alert('Спасибо за заявку! Мы свяжемся с вами в рабочее время клиники.');
     closeModal();
 });
+
+// --- Логика лайтбокса (увеличение документов) ---
+function openLightbox(imgSrc, captionText) {
+    const lightbox = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    
+    lightboxImg.src = imgSrc;
+    lightboxCaption.innerText = captionText || '';
+    lightbox.style.display = 'flex';
+}
+
+function closeLightbox() {
+    document.getElementById('lightbox-modal').style.display = 'none';
+}
+
+// Закрытие лайтбокса по клавише Escape
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeLightbox();
+    }
+});
+

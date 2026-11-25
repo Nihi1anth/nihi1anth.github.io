@@ -96,26 +96,59 @@
             <div class="info-grid">
                 <div class="info-block">
                     <h3>Организация</h3>
-                    <p><strong>Наименование:</strong> ООО «СТОМАТОЛОГИЯ ВИЗИТ»</p>
-                    <p><strong>Лицензия:</strong> ЛО-19-01-000656</p>
-                    <p><strong>ИНН / ОГРН:</strong> 1904005050 / 1071901003019</p>
-                    <p><strong>Директор:</strong> Бычкова Нина Анатольевна</p>
-                    <p><strong>Юр. адрес:</strong> 655650, Республика Хакасия, Алтайский район, с. Белый Яр, ул. Ленина,
-                        51А</p>
+                    <p><strong>Наименование:</strong> ООО «Визит»</p>
+                    <p><strong>Юридический адрес:</strong> 655650, Республика Хакасия, Алтайский район, с.Белый Яр, ул.Ленина, д.51А</p>
+                    <p><strong>Фактический адрес:</strong> 655650, Республика Хакасия, Алтайский район, с.Белый Яр, ул.Ленина, д.51А</p>
+                    <p><strong>Адрес электронной почты:</strong> nina.bychkova.65@mail.ru</p>
+                    <p><strong>Контактный телефон:</strong> 8-983-1909-398</p>
+                    <p><strong>ИНН / КПП:</strong> 1904005050 / 190401001</p>
+                    <p><strong>ОГРН:</strong> 1071901003019</p>
+                    <p><strong>Руководитель (должность, ФИО): </strong> Бычкова Нина Анатольевна</p>
+                    <p><strong>Главный бухгалтер: </strong> нет</p>
+                    <p><strong>Лицо, уполномоченное подписывать договоры по доверенности: </strong> нет</p>
                 </div>
                 <div class="info-block">
                     <h3>Банковские реквизиты</h3>
                     <p><strong>Банк:</strong> ООО «Хакасский муниципальный банк»</p>
-                    <p><strong>Р/с:</strong> 40702810900010147286</p>
-                    <p><strong>Кор/с:</strong> 30101810900000000745</p>
                     <p><strong>БИК:</strong> 049514745</p>
-                    <p><strong>E-mail:</strong> nina.bychkova.65@mail.ru</p>
+                    <p><strong>Корреспондентский счет:</strong> 30101810900000000745</p>
+                    <p><strong>Расчетный счет:</strong> 40702810900010147286</p>
+                    <p><strong>Уплата НДС (наличие / отсутствие освобождения от уплаты налога на добавленную стоимость):</strong> Освобождены от уплаты</p>
+                    <p><strong>Наличие лицензии:</strong> Л041-01182-19/00291726 <br>
+                        Выдана Министерством здравоохранения Республики Хакасия от 06.03.2014г</p>
                 </div>
+            </div>
+            <!-- Блок скан-копий лицензии -->
+            <div class="license-gallery">
+                <div class="license-card" onclick="openLightbox('./public/images/license/license-1.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 1)')">
+                    <img src="./public/images/license/license-1.jpg" alt="Лицензия ООО Стоматология Визит — страница 1" loading="lazy">
+                    <span>🔍 Увеличить (стр. 1)</span>
+                </div>
+                <div class="license-card" onclick="openLightbox('./public/images/license/license-2.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 2)')">
+                    <img src="./public/images/license/license-2.jpg" alt="Лицензия ООО Стоматология Визит — страница 2" loading="lazy">
+                    <span>🔍 Увеличить (стр. 2)</span>
+                </div>
+                <div class="license-card" onclick="openLightbox('./public/images/license/license-3.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 3)')">
+                    <img src="./public/images/license/license-3.jpg" alt="Лицензия ООО Стоматология Визит — страница 3" loading="lazy">
+                    <span>🔍 Увеличить (стр. 3)</span>
+                </div>
+                <div class="license-card" onclick="openLightbox('./public/images/license/license-4.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 4)')">
+                    <img src="./public/images/license/license-4.jpg" alt="Лицензия ООО Стоматология Визит — страница 4" loading="lazy">
+                    <span>🔍 Увеличить (стр. 4)</span>
+                </div>
+                
+                <!-- Если есть вторая страница (приложение), раскомментируйте блок ниже: -->
+                <!--
+                <div class="license-card" onclick="openLightbox('license-2.jpg', 'Приложение к лицензии (стр. 2)')">
+                    <img src="license-2.jpg" alt="Приложение к лицензии — страница 2" loading="lazy">
+                    <span>🔍 Увеличить (стр. 2)</span>
+                </div>
+                -->
             </div>
         </div>
     </section>
 
-
+    
     <!-- Контакты -->
     <section id="contacts" class="contacts-section">
         <div class="container">
@@ -159,6 +192,14 @@
             </form>
         </div>
     </div>
+
+    <!-- Окно для увеличения документов (Лайтбокс) -->
+    <div id="lightbox-modal" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Увеличенный документ" onclick="event.stopPropagation()">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
 
     <script src="./public/javascript/script.js"></script>
 </body>

@@ -64,27 +64,105 @@
             <h1>Здоровые улыбки в Белом Яре</h1>
             <p>Профессиональная стоматологическая помощь без боли. Современные методы лечения и протезирования для всей
                 семьи.</p>
-            <button class="btn-secondary" onclick="openModal()">Записаться на приём</button>
+            <!-- Информационный блок о способах записи и условиях приема -->
+            <div class="hero-info-box">
+                <p><strong>Способ записи:</strong> по телефону <a href="tel:+79831909398">8 983 190 93 98</a> или при
+                    личном посещении стоматологии.</p>
+                <p>Стоматология оказывает <strong>платные услуги</strong>, услуги по <strong>ДМС-полисам</strong>.</p>
+                <p class="oms-notice">По ОМС-полисам — услуги не оказывает.</p>
+            </div>
         </div>
     </section>
 
-    <!-- Блок Услуг -->
+    <!-- Блок Оказываемых услуг (строго по лицензии) -->
     <section id="services" class="services-section">
         <div class="container">
-            <h2>Наши услуги</h2>
+            <h2>Оказываемые услуги</h2>
+            <p class="services-lead">
+                Оказание первичной доврачебной медико-санитарной помощи в амбулаторных условиях по:
+            </p>
             <div class="services-grid">
                 <div class="service-card">
-                    <h3>Терапия</h3>
-                    <p>Лечение кариеса, пульпита, эстетическая реставрация зубов современными композитами.</p>
+                    <h3>Стоматология терапевтическая</h3>
+                    <p>Диагностика и лечение кариеса, пульпита, периодонтита, эстетическая реставрация зубов
+                        современными материалами.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Ортопедия</h3>
-                    <p>Все виды протезирования: съемные и несъемные протезы, коронки, восстановление зубного ряда.</p>
+                    <h3>Стоматология ортопедическая</h3>
+                    <p>Все виды современного протезирования: съемные и несъемные конструкции, коронки, восстановление
+                        зубного ряда.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Профилактика</h3>
-                    <p>Профессиональная гигиена полости рта, удаление зубного камня и налета, фторирование.</p>
+                    <h3>Рентгенология</h3>
+                    <p>Прицельная рентгенодиагностика зубов для точного контроля качества лечения и состояния корневых
+                        каналов.</p>
                 </div>
+                <div class="service-card">
+                    <h3>Сестринское дело</h3>
+                    <p>Профессиональный ассистентский уход, соблюдение строгих стандартов стерилизации, инфекционной
+                        безопасности и профилактики.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок Наши специалисты (Требование Минздрава РФ) -->
+    <section id="doctors" class="doctors-section">
+        <div class="container">
+            <h2>Наши специалисты</h2>
+            <div class="doctors-grid">
+
+                <!-- Карточка 1 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <h3>Ахпашев Александр Николаевич</h3>
+                        <span class="doctor-role">Врач стоматолог-терапевт, стоматолог-ортопед</span>
+                    </div>
+                    <ul class="doctor-edu">
+                        <li><strong>1989 г.</strong> — Красноярский государственный медицинский институт.</li>
+                        <li><strong>26.12.2023 г.</strong> — Аккредитация по специальностям: «Стоматология
+                            ортопедическая», «Стоматология терапевтическая».</li>
+                    </ul>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <h3>Бычкова Нина Анатольевна</h3>
+                        <span class="doctor-role">Зубной техник</span>
+                    </div>
+                    <ul class="doctor-edu">
+                        <li><strong>02.06.1984 г.</strong> — Абаканское медицинское училище.</li>
+                        <li><strong>26.12.2023 г.</strong> — Аккредитация по специальности «Зубной техник».</li>
+                    </ul>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <h3>Чоч Надежда Алексеевна</h3>
+                        <span class="doctor-role">Медицинская сестра</span>
+                    </div>
+                    <ul class="doctor-edu">
+                        <li><strong>19.06.1998 г.</strong> — ХГУ имени Н.Ф. Катанова.</li>
+                        <li><strong>16.09.2024 г.</strong> — Повышение квалификации.</li>
+                    </ul>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <h3>Меркулова Елена Федоровна</h3>
+                        <span class="doctor-role">Фельдшер / Рентгенолаборант</span>
+                    </div>
+                    <ul class="doctor-edu">
+                        <li><strong>27.06.2006 г.</strong> — ХГУ им. Н.Ф. Катанова (специальность «Фельдшер»).</li>
+                        <li><strong>31.05.2016 г.</strong> — Сертификат (повышение квалификации) по специальности
+                            «Рентгенология».</li>
+                        <li><strong>30.12.2025 г.</strong> — Повышение квалификации.</li>
+                    </ul>
+                </div>
+
             </div>
         </div>
     </section>
@@ -97,8 +175,10 @@
                 <div class="info-block">
                     <h3>Организация</h3>
                     <p><strong>Наименование:</strong> ООО «Визит»</p>
-                    <p><strong>Юридический адрес:</strong> 655650, Республика Хакасия, Алтайский район, с.Белый Яр, ул.Ленина, д.51А</p>
-                    <p><strong>Фактический адрес:</strong> 655650, Республика Хакасия, Алтайский район, с.Белый Яр, ул.Ленина, д.51А</p>
+                    <p><strong>Юридический адрес:</strong> 655650, Республика Хакасия, Алтайский район, с.Белый Яр,
+                        ул.Ленина, д.51А</p>
+                    <p><strong>Фактический адрес:</strong> 655650, Республика Хакасия, Алтайский район, с.Белый Яр,
+                        ул.Ленина, д.51А</p>
                     <p><strong>Адрес электронной почты:</strong> nina.bychkova.65@mail.ru</p>
                     <p><strong>Контактный телефон:</strong> 8-983-1909-398</p>
                     <p><strong>ИНН / КПП:</strong> 1904005050 / 190401001</p>
@@ -113,30 +193,39 @@
                     <p><strong>БИК:</strong> 049514745</p>
                     <p><strong>Корреспондентский счет:</strong> 30101810900000000745</p>
                     <p><strong>Расчетный счет:</strong> 40702810900010147286</p>
-                    <p><strong>Уплата НДС (наличие / отсутствие освобождения от уплаты налога на добавленную стоимость):</strong> Освобождены от уплаты</p>
+                    <p><strong>Уплата НДС (наличие / отсутствие освобождения от уплаты налога на добавленную
+                            стоимость):</strong> Освобождены от уплаты</p>
                     <p><strong>Наличие лицензии:</strong> Л041-01182-19/00291726 <br>
                         Выдана Министерством здравоохранения Республики Хакасия от 06.03.2014г</p>
                 </div>
             </div>
             <!-- Блок скан-копий лицензии -->
             <div class="license-gallery">
-                <div class="license-card" onclick="openLightbox('./public/images/license/license-1.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 1)')">
-                    <img src="./public/images/license/license-1.jpg" alt="Лицензия ООО Стоматология Визит — страница 1" loading="lazy">
+                <div class="license-card"
+                    onclick="openLightbox('./public/images/license/license-1.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 1)')">
+                    <img src="./public/images/license/license-1.jpg" alt="Лицензия ООО Стоматология Визит — страница 1"
+                        loading="lazy">
                     <span>🔍 Увеличить (стр. 1)</span>
                 </div>
-                <div class="license-card" onclick="openLightbox('./public/images/license/license-2.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 2)')">
-                    <img src="./public/images/license/license-2.jpg" alt="Лицензия ООО Стоматология Визит — страница 2" loading="lazy">
+                <div class="license-card"
+                    onclick="openLightbox('./public/images/license/license-2.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 2)')">
+                    <img src="./public/images/license/license-2.jpg" alt="Лицензия ООО Стоматология Визит — страница 2"
+                        loading="lazy">
                     <span>🔍 Увеличить (стр. 2)</span>
                 </div>
-                <div class="license-card" onclick="openLightbox('./public/images/license/license-3.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 3)')">
-                    <img src="./public/images/license/license-3.jpg" alt="Лицензия ООО Стоматология Визит — страница 3" loading="lazy">
+                <div class="license-card"
+                    onclick="openLightbox('./public/images/license/license-3.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 3)')">
+                    <img src="./public/images/license/license-3.jpg" alt="Лицензия ООО Стоматология Визит — страница 3"
+                        loading="lazy">
                     <span>🔍 Увеличить (стр. 3)</span>
                 </div>
-                <div class="license-card" onclick="openLightbox('./public/images/license/license-4.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 4)')">
-                    <img src="./public/images/license/license-4.jpg" alt="Лицензия ООО Стоматология Визит — страница 4" loading="lazy">
+                <div class="license-card"
+                    onclick="openLightbox('./public/images/license/license-4.jpg', 'Лицензия № ЛО-19-01-000656 (стр. 4)')">
+                    <img src="./public/images/license/license-4.jpg" alt="Лицензия ООО Стоматология Визит — страница 4"
+                        loading="lazy">
                     <span>🔍 Увеличить (стр. 4)</span>
                 </div>
-                
+
                 <!-- Если есть вторая страница (приложение), раскомментируйте блок ниже: -->
                 <!--
                 <div class="license-card" onclick="openLightbox('license-2.jpg', 'Приложение к лицензии (стр. 2)')">
@@ -148,7 +237,7 @@
         </div>
     </section>
 
-    
+
     <!-- Контакты -->
     <section id="contacts" class="contacts-section">
         <div class="container">
@@ -196,7 +285,8 @@
     <!-- Окно для увеличения документов (Лайтбокс) -->
     <div id="lightbox-modal" class="lightbox" onclick="closeLightbox()">
         <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
-        <img id="lightbox-img" class="lightbox-content" src="" alt="Увеличенный документ" onclick="event.stopPropagation()">
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Увеличенный документ"
+            onclick="event.stopPropagation()">
         <div id="lightbox-caption" class="lightbox-caption"></div>
     </div>
 

@@ -459,8 +459,9 @@ body.a11y-no-images .map-container {
     background: var(--white);
     padding: 25px;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    text-align: center; /* Центрирует заголовок и описание лицензии */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    /* Центрирует заголовок и описание лицензии */
 }
 
 .license-section h3 {
@@ -471,7 +472,8 @@ body.a11y-no-images .map-container {
 .license-gallery {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center; /* Выравнивает карточки строго по центру */
+    justify-content: center;
+    /* Выравнивает карточки строго по центру */
     gap: 20px;
     margin-top: 20px;
 }
@@ -556,4 +558,181 @@ body.a11y-no-images .map-container {
 
 .lightbox-close:hover {
     color: var(--secondary-color);
+}
+
+/* Оформление вводного текста в блоке услуг */
+.services-lead {
+    text-align: center;
+    max-width: 750px;
+    margin: -20px auto 35px;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+/* Выравнивание 4 карточек в аккуратную сетку 2x2 на больших экранах */
+@media (min-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* --- Информационный блок на главном экране --- */
+.hero-info-box {
+    background: rgba(255, 255, 255, 0.9);
+    border-left: 5px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 20px 25px;
+    max-width: 680px;
+    margin: 25px auto 0;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 102, 204, 0.08);
+}
+
+.hero-info-box p {
+    margin: 0 0 10px 0 !important;
+    font-size: 16px !important;
+    max-width: 100% !important;
+    color: var(--text-color);
+}
+
+.hero-info-box p:last-child {
+    margin-bottom: 0 !important;
+}
+
+.hero-info-box a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.hero-info-box a:hover {
+    text-decoration: underline;
+}
+
+.oms-notice {
+    color: #555555 !important;
+    font-weight: 500;
+}
+
+/* Адаптация блока под режим для слабовидящих */
+body.a11y-theme-white .hero-info-box {
+    background: #fff !important;
+    border: 2px solid #000 !important;
+}
+
+body.a11y-theme-black .hero-info-box {
+    background: #000 !important;
+    border: 2px solid #fff !important;
+}
+
+body.a11y-theme-blue .hero-info-box {
+    background: #9dd1ff !important;
+    border: 2px solid #063462 !important;
+}
+
+/* Плавная прокрутка при клике по верхнему меню */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- Секция Наши специалисты --- */
+.doctors-section {
+    padding: 60px 0;
+    background: var(--bg-light);
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+@media (min-width: 900px) {
+    .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.doctor-card {
+    background: var(--white);
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid var(--primary-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.doctor-header {
+    border-bottom: 1px solid #eef2f5;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.doctor-header h3 {
+    color: var(--text-color);
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.doctor-role {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.doctor-edu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.doctor-edu li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.doctor-edu li:last-child {
+    margin-bottom: 0;
+}
+
+.doctor-edu li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--secondary-color);
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+/* Адаптация под версию для слабовидящих */
+body.a11y-theme-white .doctor-card {
+    background: #fff !important;
+    border: 2px solid #000 !important;
+}
+
+body.a11y-theme-black .doctor-card {
+    background: #000 !important;
+    border: 2px solid #fff !important;
+}
+
+body.a11y-theme-blue .doctor-card {
+    background: #9dd1ff !important;
+    border: 2px solid #063462 !important;
+}
+
+body.a11y-theme-black .doctor-edu li {
+    color: #fff !important;
+}
+
+body.a11y-theme-blue .doctor-edu li {
+    color: #063462 !important;
 }
